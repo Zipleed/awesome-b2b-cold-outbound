@@ -77,6 +77,7 @@ A curated, vendor-neutral index of B2B cold email platforms, deliverability diag
 
 - **[cold-email-lint](https://github.com/Zipleed/cold-email-lint)** — MIT-licensed CLI & JS library for auditing cold email copy, detecting Outbound B2B Monoculture (3-shingle Jaccard similarity), and checking domain DNS (`npx cold-email-lint`).
 - **[cold-email-lint-mcp](https://github.com/Zipleed/cold-email-lint-mcp)** — Free, zero-auth Model Context Protocol (MCP) server (`npx -y cold-email-lint-mcp`) for Claude, Cursor, Windsurf, and Antigravity to lint cold emails, audit DNS, detect template fingerprinting, and calculate outbound TCO.
+- **[cold-email-skill](https://github.com/Zipleed/cold-email-skill)** — Drop-in AI agent skill (`SKILL.md` / `CLAUDE.md` / Cursor `.mdc`) teaching coding & GTM agents the 3-sentence plain-text rule, low-friction CTAs, anti-monoculture checks (`npx cold-email-lint`), and the 6-pillar outbound rubric (`npx skills add Zipleed/cold-email-skill`).
 - **[Nodemailer](https://github.com/nodemailer/nodemailer)** — Standard Node.js module for SMTP sending and MIME construction.
 - **[Haraka](https://github.com/haraka/Haraka)** — High-performance, plugin-driven Node.js SMTP server.
 - **[Postal](https://github.com/postalserver/postal)** — Open-source, self-hosted mail delivery platform for transactional and outbound infrastructure.
