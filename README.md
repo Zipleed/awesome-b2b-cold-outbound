@@ -86,6 +86,7 @@ A curated, vendor-neutral index of B2B cold email platforms, deliverability diag
 ## Empirical Benchmarks & Research
 
 - **[2026 Cold Email Benchmarks (Zipleed)](https://zipleed.com/blog/cold-email-benchmarks)** — Quarterly living benchmark covering B2B reply rates, 3-sentence plain-text vs. HTML pitch performance, low-friction CTA vs. calendar-link lift, hard-bounce thresholds, and cost-per-lead math.
+- **[2026 B2B Cold Outbound Buyer's Guide & RFP Checklist](https://zipleed.com/blog/b2b-cold-outbound-buyers-guide-rfp-checklist)** — Vendor-neutral 6-pillar procurement rubric and 10-point RFP checklist covering domain isolation, all-in unit economics, template-fingerprint avoidance, and sub-24-hour launch criteria.
 - **[Gong Labs Cold Email Research](https://www.gong.io/labs/)** — Data-backed analyses of CTA phrasing, email length, and reply conversion across millions of sales emails.
 - **[Backlinko Cold Email Outreach Study](https://backlinko.com/cold-email-outreach)** — Large-scale observational study on subject lines, follow-up cadence, and personalization lift.
 - **[Zipleed Outbound Platform Comparisons](https://zipleed.com/compare/)** — Side-by-side unit-economics breakdowns (Zipleed vs. Instantly, Smartlead, Apollo, Explee, and agencies), including explicit criteria for when each tool is *not* the right fit.
