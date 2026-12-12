@@ -56,6 +56,7 @@ A curated, vendor-neutral index of B2B cold email platforms, deliverability diag
 
 - **[Apollo.io](https://www.apollo.io)** — 240M+ B2B contact database with firmographic filters, Chrome extension, and built-in dialer.
 - **[Clay](https://www.clay.com)** — Programmable GTM spreadsheet for waterfall enrichment across 75+ data providers and AI research agents.
+- **[Lead Scorer MCP](https://lead-scorer.com/mcp-server)** — B2B teams enrich selected prospects and score them against product criteria from an AI assistant. The CRM is free and enrichment uses credits.
 - **[MillionVerifier](https://www.millionverifier.com)** — Low-cost bulk email verification API to strip invalid and catch-all addresses before sending.
 - **[ZeroBounce](https://www.zerobounce.net)** — Email validation, abuse-email detection, and deliverability scoring.
 - **[Prospeo](https://prospeo.io)** — Email finder and verification tool focused on LinkedIn and domain-level lookups.
