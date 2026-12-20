@@ -43,6 +43,7 @@ A curated, vendor-neutral index of B2B cold email platforms, deliverability diag
 *Tools where you bring and warm your own secondary domains and mailboxes.*
 
 - **[Instantly](https://instantly.ai)** — High-volume cold email sequencer with unlimited inbox connections, built-in warmup network, and Unibox.
+- **[LinkedCamp](https://www.linkedcamp.com)** — LinkedIn and email outreach platform for agencies, with a hosted remote MCP server and REST API to manage campaigns, sequences, leads and the unified inbox from an AI assistant; paid (Pro or Agency plan).
 - **[Smartlead](https://smartlead.ai)** — Multi-inbox sequencer popular with outbound agencies and GTM engineers for its API, webhooks, and white-label client portal.
 - **[Lemlist](https://www.lemlist.com)** — Multi-channel outbound platform combining email sequences with LinkedIn steps and visual personalization.
 - **[Woodpecker](https://woodpecker.co)** — B2B cold email tool focused on agency client management and conservative sending throttles.
