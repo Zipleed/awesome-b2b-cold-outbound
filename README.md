@@ -47,6 +47,7 @@ A curated, vendor-neutral index of B2B cold email platforms, deliverability diag
 - **[Lemlist](https://www.lemlist.com)** — Multi-channel outbound platform combining email sequences with LinkedIn steps and visual personalization.
 - **[Woodpecker](https://woodpecker.co)** — B2B cold email tool focused on agency client management and conservative sending throttles.
 - **[Saleshandy](https://www.saleshandy.com)** — Sequence automation tool with sender rotation and unified inbox for SMB sales teams.
+- **[Autotouch AI](https://www.autotouch.ai)** — AI-first B2B sales engagement platform combining Research Tables, 5-provider verified email and mobile waterfall enrichment, multichannel sequences (email, LinkedIn, 6-line parallel dialer), Unified Inbox, 2-way Attio/HubSpot sync, and hosted MCP.
 
 ---
 
